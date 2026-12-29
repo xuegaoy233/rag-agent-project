@@ -1,0 +1,16 @@
+实训环境安装说明（公开）
+
+1. 安装 Anaconda
+   下载 Anaconda Distribution，安装时不要勾选 Add to PATH。
+
+2. 创建虚拟环境
+   使用命令：conda create -n rag_demo python=3.12
+   激活环境：conda activate rag_demo
+
+3. 安装依赖
+   使用 pip install -r requirements.txt。
+   如果遇到 orjson 找不到匹配版本，通常是因为 Python 版本过高，建议使用 Python 3.12。
+
+4. 启动本地 one-api
+   确保 Docker Desktop 已启动。
+   浏览器访问 http://localhost:3000，默认账号 root，首次登录后修改密码。

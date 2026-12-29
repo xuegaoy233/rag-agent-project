@@ -1,0 +1,10 @@
+常见问题（公开）
+
+问：为什么启动 main.py 报 ModuleNotFoundError: No module named 'pydantic'？
+答：当前 Python 环境没有安装依赖，请在项目目录执行 pip install -r requirements.txt，并确认 PyCharm 解释器与安装环境一致。
+
+问：为什么访问 http://localhost:8012 打不开？
+答：8012 是 FastAPI 后端接口服务，不提供网页首页；请确认 main.py 已启动，并用接口测试脚本调用，或访问 Gradio 前端端口 7860。
+
+问：为什么改了 prompt 后模型还是按旧风格回答？
+答：可能是 SQLite memory.db 中保存了旧历史对话，历史上下文会作为示例影响模型输出。修改 Prompt 后测试应清空 memory.db 或使用新会话 ID。
